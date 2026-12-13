@@ -33,11 +33,11 @@
       </nav>
 
       <section class="page-intro-grid">
-        <article class="page-intro-copy"><p class="eyebrow">1.1 / Datos</p><h1 class="page-title">Exploración de datos</h1><p class="page-lead">Inspecciona los registros y las variables químicas antes de entrenar el modelo.</p></article>
+        <article class="page-intro-copy"><p class="eyebrow">1.1 / Datos</p><h1 class="page-title">Exploración de datos</h1><p class="page-lead">Cada fila corresponde a un vino. Un sumiller ha catado los vinos y les ha asignado una nota de calidad del 0 al 10. Los demás parámetros de la tabla proceden de análisis químicos realizados en el laboratorio.</p></article>
 
         <aside class="summary-grid">
           <article class="card metric-card">
-            <span class="metric-card__label">Dataset objetivo</span>
+            <span class="metric-card__label">Registros</span>
             <strong class="metric-card__value">6.497</strong>
             
           </article>
@@ -68,9 +68,7 @@
 
           
 
-          <div class="dataset-banner" id="datasetBanner">
-            <strong>Dataset completo:</strong> la tabla usa los 6.497 registros integrados en la propia práctica.
-          </div>
+          
 
           <div class="table-toolbar">
             <label class="toolbar-group">
@@ -89,7 +87,7 @@
                 id="searchInput"
                 class="input"
                 type="search"
-                placeholder="Escribe un valor o nombre de columna"
+                placeholder="Buscar un valor"
                 autocomplete="off"
               />
             </label>
@@ -124,7 +122,6 @@
         <h2 id="worksheet-title">Preguntas</h2>
         <div class="worksheet-fields"></div>
         <p class="worksheet-status" role="status" hidden></p>
-        <button type="button" class="button button--secondary worksheet-export">Descargar respuestas</button>
       </section>
       <div class="step-bottom" aria-label="Navegación entre pasos"><a class="button button--secondary" href="./index.html">← Introducción</a><a class="button button--primary" href="./estadisticas.html">Estadísticas →</a></div>
     </main>

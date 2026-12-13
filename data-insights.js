@@ -13,8 +13,7 @@ if (dataPage) {
     { key: 'pH', label: 'pH' },
     { key: 'sulphates', label: 'Sulfatos' },
     { key: 'alcohol', label: 'Alcohol' },
-    { key: 'quality', label: 'Calidad' },
-    { key: 'type', label: 'Tipo' }
+    { key: 'quality', label: 'Calidad' }
   ];
 
   const headRow = document.getElementById('tableHeadRow');
@@ -29,7 +28,6 @@ if (dataPage) {
   const totalRecordsEl = document.querySelector('[data-metric="total-records"]');
   const variableCountEl = document.querySelector('[data-metric="variables-count"]');
   const statusTextEl = document.querySelector('[data-metric="status-text"]');
-  const datasetBanner = document.getElementById('datasetBanner');
 
   const embeddedData = Array.isArray(window.WINE_DATA) ? window.WINE_DATA : [];
 
@@ -146,13 +144,10 @@ if (dataPage) {
 
   const initializeSummary = () => {
     const totalRecords = state.rows.length;
-    const variableCount = columns.length - 1; // sin contar tipo como variable química/objetivo conjunta
+    const variableCount = columns.length - 1; // excluye la variable objetivo
     if (totalRecordsEl) totalRecordsEl.textContent = totalRecords.toLocaleString('es-ES');
     if (variableCountEl) variableCountEl.textContent = String(variableCount);
     if (statusTextEl) statusTextEl.textContent = 'datos locales cargados';
-    if (datasetBanner) {
-      datasetBanner.innerHTML = '<strong>Dataset integrado:</strong> los datos se cargan localmente.';
-    }
   };
 
   rowsPerPage?.addEventListener('change', () => {

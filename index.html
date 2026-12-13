@@ -32,7 +32,31 @@
         <a class="step-card" href="./evaluacion-avanzada.html"><span class="step-card__label">Extra</span><strong class="step-card__title">Análisis extra</strong></a>
       </nav>
 
-      <section class="home-intro"><p class="eyebrow">CASO PRÁCTICO · VINITOS S.L.</p><h1>Predicción de la calidad del vino</h1><p class="page-lead">Vinitos S.L. quiere orientar sus compras hacia vinos de gama alta. Tu misión es construir un modelo que, a partir de las características químicas del vino, determine si conviene comprarlo. Los datos históricos incluyen una puntuación de calidad de 0 a 10.</p><a class="button button--primary" href="./datos.html">Comenzar la práctica →</a></section>
+      <section class="home-intro" aria-labelledby="case-title">
+        <p class="eyebrow">CASO PRÁCTICO · VINITOS S.L.</p>
+        <h1 id="case-title">¿Puede una IA reconocer un buen vino?</h1>
+        <p class="page-lead">Acabas de incorporarte al departamento de ciencia de datos de Vinitos S.L. La dirección quiere transformar el negocio: dejar de competir por precio y especializarse en vinos de alta calidad.</p>
+      </section>
+
+      <section class="case-brief" aria-labelledby="mission-title">
+        <article class="card case-story">
+          <h2 id="mission-title">El encargo de la dirección</h2>
+          <p>Seleccionar un buen vino no es fácil. Hasta ahora, la empresa ha recurrido a un sumiller para catar los vinos y valorar su calidad. Pero examinar cada vino de esta manera cuesta tiempo y dinero, y una mala compra puede perjudicar la reputación de la empresa.</p>
+          <p>La dirección quiere saber si es posible tomar decisiones de compra a partir de los datos. Por suerte, dispone de miles de registros históricos que incluyen mediciones químicas de laboratorio y las notas de calidad asignadas durante las catas.</p>
+          <p>Tu trabajo será utilizar esos ejemplos para entrenar un modelo de aprendizaje automático que, ante un vino nuevo, recomiende <strong>comprarlo o rechazarlo</strong> sin necesidad de catarlo previamente.</p>
+          <a class="button button--primary" href="./datos.html">Comenzar la práctica →</a>
+        </article>
+        <aside class="card case-objectives" aria-labelledby="objectives-title">
+          <h2 id="objectives-title">Tu misión</h2>
+          <ol>
+            <li><strong>Investigar los datos.</strong> Averigua qué información tienes y qué variables pueden resultar útiles.</li>
+            <li><strong>Diseñar un modelo.</strong> Decide qué calidad mínima exigir, qué atributos utilizar y cómo entrenarlo.</li>
+            <li><strong>Ponerlo a prueba.</strong> Comprueba cuántas veces acierta y qué errores comete al recomendar una compra.</li>
+            <li><strong>Asesorar a la dirección.</strong> Busca una configuración adecuada y decide si recomendarías utilizarla en la empresa.</li>
+          </ol>
+          <p class="case-stakes">Comprar un vino mediocre y rechazar un vino excelente son errores distintos. Tendrás que valorar qué consecuencias tienen para Vinitos S.L.</p>
+        </aside>
+      </section>
       <section class="home-route" aria-labelledby="route-title"><h2 id="route-title">Recorrido de la práctica</h2><div class="route-grid">
       <a class="card route-card" href="./datos.html"><span class="section-kicker">1.1</span><h3>Datos <span aria-hidden="true">→</span></h3><p>Inspecciona los registros del conjunto de datos.</p></a>
 <a class="card route-card" href="./estadisticas.html"><span class="section-kicker">1.2</span><h3>Estadísticas <span aria-hidden="true">→</span></h3><p>Analiza distribuciones y correlaciones.</p></a>

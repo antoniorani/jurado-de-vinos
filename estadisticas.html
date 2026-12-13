@@ -41,11 +41,7 @@
             <strong class="dashboard-card__value" data-stat="quality-count">0</strong>
             
           </article>
-          <article class="card dashboard-card">
-            <span class="dashboard-card__label">Variable seleccionada</span>
-            <strong class="dashboard-card__value" data-stat="selected-variable">Alcohol</strong>
-            
-          </article>
+          
           <article class="card dashboard-card">
             <span class="dashboard-card__label">Mejor correlación</span>
             <strong class="dashboard-card__value" data-stat="best-correlation">—</strong>
@@ -56,75 +52,33 @@
 
       
 
-      <section class="statistics-layout" id="resumen-estadistico">
-        <div class="chart-stack">
-          <article class="card chart-card">
-            <div class="section-heading">
-              <div>
-                <span class="section-kicker">Distribución</span>
-                <h3>Histograma de calidad</h3>
-              </div>
-              <div class="tag tag--soft">Resumen global</div>
+      <section class="statistics-layout statistics-overview" id="resumen-estadistico">
+        <article class="card chart-card">
+          <div class="section-heading"><h3>Histograma de calidad</h3></div>
+          <p class="section-copy">Número de vinos que han recibido cada puntuación de calidad.</p>
+          <div class="chart-shell"><canvas id="qualityChart" aria-label="Histograma de calidad"></canvas></div>
+        </article>
+        <article class="card stats-card">
+          <div class="section-heading"><h3>Correlación con la calidad</h3></div>
+          <p class="section-copy">Un valor positivo indica que la variable tiende a aumentar con la calidad; un valor negativo, lo contrario.</p>
+          <div id="correlationList" class="legend-list"></div>
+        </article>
+        <article class="card stats-card variable-inspector" aria-labelledby="inspector-title">
+          <h3 id="inspector-title">Estadísticas por variable</h3>
+          <div class="variable-control">
+            <label for="variableSelect">Selecciona la variable que quieres analizar</label>
+            <select id="variableSelect" class="input input--select input--wide" aria-controls="variable-results"></select>
+          </div>
+          <div id="variable-results" class="variable-results">
+            <h4 aria-live="polite">Estadísticas de <span data-stat="selected-variable">Alcohol</span> por calidad</h4>
+            <div class="data-table-wrap table-lite-wrap">
+              <table class="table-lite" aria-label="Estadísticas de la variable seleccionada por grupo de calidad">
+                <thead><tr><th scope="col">Calidad</th><th scope="col">Media</th><th scope="col">Desv. típica</th><th scope="col">Mediana</th></tr></thead>
+                <tbody id="statsByQualityBody"></tbody>
+              </table>
             </div>
-            <p class="section-copy">
-              Las barras muestran cuántos vinos hay en cada puntuación de calidad. Así puedes ver rápidamente qué calidades son más frecuentes.
-            </p>
-            <div class="chart-shell">
-              <canvas id="qualityChart" aria-label="Histograma de calidad"></canvas>
-            </div>
-          </article>
-
-          <article class="card stats-card">
-            <div class="section-heading">
-              <div>
-                <span class="section-kicker">Correlación</span>
-                <h3>Variables relacionadas con la calidad</h3>
-              </div>
-            </div>
-            <p class="section-copy">
-              Este bloque resume la correlación lineal entre cada variable y la calidad. Un valor positivo indica que la variable tiende a aumentar con la calidad; un valor negativo, lo contrario.
-            </p>
-            <div id="correlationList" class="legend-list"></div>
-          </article>
-        </div>
-
-        <aside class="stats-stack">
-          <article class="card control-card">
-            <div class="section-heading section-heading--compact">
-              <div>
-                <span class="section-kicker">Selector</span>
-                <h3>Variable a inspeccionar</h3>
-              </div>
-            </div>
-            <div class="control-grid">
-              <label class="toolbar-group">
-                <span>Variable</span>
-                <select id="variableSelect" class="input input--select input--wide"></select>
-              </label>
-            </div>
-            
-          </article>
-
-          <article class="card stats-card">
-            <div class="section-heading section-heading--compact">
-              <div>
-                <span class="section-kicker">Por grupo</span>
-                <h3>Estadísticas por calidad</h3>
-              </div>
-            </div>
-            <div class="data-table-wrap table-lite-wrap"><table class="table-lite" aria-label="Estadísticas por grupo de calidad">
-              <thead>
-                <tr>
-                  <th>Calidad</th>
-                  <th>Media</th>
-                  <th>Desv. típica</th>
-                  <th>Mediana</th>
-                </tr>
-              </thead>
-              <tbody id="statsByQualityBody"></tbody>
-            </table></div>
-          </article>
-        </aside>
+          </div>
+        </article>
       </section>
 
 
@@ -134,7 +88,6 @@
         <h2 id="worksheet-title">Preguntas</h2>
         <div class="worksheet-fields"></div>
         <p class="worksheet-status" role="status" hidden></p>
-        <button type="button" class="button button--secondary worksheet-export">Descargar respuestas</button>
       </section>
       <div class="step-bottom" aria-label="Navegación entre pasos"><a class="button button--secondary" href="./datos.html">← Datos</a><a class="button button--primary" href="./entrenamiento.html">Entrenamiento →</a></div>
     </main>

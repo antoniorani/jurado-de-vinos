@@ -84,3 +84,35 @@ body{background:var(--color-bg);line-height:1.55}
 }
 
 .worksheet h2{font-size:1.5rem;margin:0 0 20px;letter-spacing:-.03em}.worksheet-status{color:#7a3044;margin:0 0 12px}.worksheet-item textarea{min-height:88px}.worksheet-item + .worksheet-item{border-top:1px solid var(--color-border);padding-top:16px}
+
+/* Briefing and variable inspector */
+.home-intro h1{max-width:23ch}
+.home-intro .page-lead{margin-bottom:0}
+.case-brief{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;margin-bottom:32px;align-items:start}
+.case-story,.case-objectives{padding:clamp(20px,3vw,34px)}
+.case-brief h2{font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.2;letter-spacing:-.03em;margin:0 0 16px}
+.case-brief p,.case-brief li{color:var(--color-text-soft);line-height:1.7}
+.case-brief p{margin:0 0 15px}
+.case-story strong,.case-objectives strong{color:var(--color-text)}
+.case-story .button{margin-top:5px}
+.case-objectives ol{padding-left:1.35rem;margin:0 0 18px}
+.case-objectives li+li{margin-top:12px}
+.case-objectives li::marker{font-weight:700;color:var(--color-primary)}
+.case-objectives .case-stakes{border-top:1px solid var(--color-border);padding-top:16px;margin:0}
+.statistics-overview{align-items:stretch}
+.statistics-overview>.chart-card,.statistics-overview>.stats-card{min-width:0}
+.statistics-overview .chart-card{display:flex;flex-direction:column}
+.statistics-overview .chart-shell{flex:1;min-height:320px}
+.variable-inspector{grid-column:1/-1}
+.variable-inspector h3{margin:0 0 16px;font-size:1.2rem}
+.variable-control{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px;background:var(--color-bg);border-radius:8px}
+.variable-control label{font-weight:650;font-size:.9rem}
+.variable-control select{min-width:220px;max-width:100%;margin-left:auto}
+.variable-results{margin-top:20px}
+.variable-results h4{margin:0 0 10px;font-size:.98rem;font-weight:650}
+.variable-results h4 span{color:var(--color-primary)}
+.variable-results .table-lite{min-width:320px;font-variant-numeric:tabular-nums}
+.variable-results .table-lite th:not(:first-child),.variable-results .table-lite td:not(:first-child){text-align:right}
+.variable-results .table-lite tbody tr:nth-child(even){background:var(--color-bg-soft)}
+.worksheet-fields{margin-bottom:0}
+@media(max-width:760px){.case-brief{grid-template-columns:minmax(0,1fr)}.variable-control{align-items:stretch;flex-direction:column}.variable-control select{margin-left:0;min-width:0;width:100%}}
