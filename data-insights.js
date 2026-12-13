@@ -151,7 +151,7 @@ if (dataPage) {
     if (variableCountEl) variableCountEl.textContent = String(variableCount);
     if (statusTextEl) statusTextEl.textContent = 'datos locales cargados';
     if (datasetBanner) {
-      datasetBanner.innerHTML = '<strong>Modo robusto activado:</strong> esta pantalla usa un archivo JavaScript local con el dataset integrado, por lo que funciona incluso si abres el HTML directamente con doble clic.';
+      datasetBanner.innerHTML = '<strong>Dataset integrado:</strong> los datos se cargan localmente.';
     }
   };
 

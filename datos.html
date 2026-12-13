@@ -17,84 +17,46 @@
     />
 
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./layout.css" />
   </head>
   <body>
     <main class="page-shell" data-page="data-insights">
-      <header class="topbar">
-        <div class="brand" aria-label="Identidad del proyecto">
-          <div class="brand__badge">🍷</div>
-          <div>
-            <h1 class="brand__title">Jurado de Vinos</h1>
-            <p class="brand__subtitle">Práctica interactiva de aprendizaje automático</p>
-          </div>
-        </div>
-
-        <div class="status-pill">Paso 1.1 · Exploración de datos</div>
-      </header>
+      <header class="topbar"><a class="brand" href="./index.html" aria-label="Jurado de Vinos, inicio"><span class="brand__badge" aria-hidden="true">JV</span><span class="brand__title">JURADO DE VINOS<span class="brand-dot">.</span></span></a><span class="status-pill">LABORATORIO DOCENTE · PASO 1.1</span></header>
 
       <nav class="steps" aria-label="Pasos de la práctica">
-        <a class="step-card" href="./index.html">
-          <span class="step-card__label">Paso 0</span>
-          <strong class="step-card__title">Introducción al caso</strong>
-        </a>
-        <a class="step-card step-card--active" href="./datos.html">
-          <span class="step-card__label">Paso 1</span>
-          <strong class="step-card__title">Exploración de datos</strong>
-        </a>
-        <a class="step-card" href="./entrenamiento.html">
-          <span class="step-card__label">Paso 2</span>
-          <strong class="step-card__title">Entrenamiento del modelo</strong>
-        </a>
-        <a class="step-card" href="./evaluacion.html">
-          <span class="step-card__label">Paso 3</span>
-          <strong class="step-card__title">Evaluación y conclusiones</strong>
-        </a>
+        <a class="step-card" href="./index.html"><span class="step-card__label">00</span><strong class="step-card__title">Introducción</strong></a>
+        <a class="step-card step-card--active" aria-current="page" href="./datos.html"><span class="step-card__label">1.1</span><strong class="step-card__title">Datos</strong></a>
+        <a class="step-card" href="./estadisticas.html"><span class="step-card__label">1.2</span><strong class="step-card__title">Estadísticas</strong></a>
+        <a class="step-card" href="./entrenamiento.html"><span class="step-card__label">02</span><strong class="step-card__title">Entrenamiento</strong></a>
+        <a class="step-card" href="./evaluacion.html"><span class="step-card__label">03</span><strong class="step-card__title">Evaluación</strong></a>
+        <a class="step-card" href="./evaluacion-avanzada.html"><span class="step-card__label">Extra</span><strong class="step-card__title">Análisis extra</strong></a>
       </nav>
 
       <section class="page-intro-grid">
-        <article class="card page-intro-copy">
-          <span class="eyebrow">Paso 1.1 · Vista inicial del conjunto de datos</span>
-          <h2 class="page-title">Antes de entrenar, primero hay que mirar los datos.</h2>
-          <p class="page-lead">
-            El primer paso al construir un modelo consiste en entender la información disponible. En
-            este caso, el contenido del dataset se presenta como una tabla con variables químicas del
-            vino que más adelante usaremos para predecir su calidad.
-          </p>
-          <p>
-            Además de observar la tabla, conviene empezar a plantearse algunas preguntas: ¿qué forma
-            tiene la variable que queremos predecir?, ¿es numérica?, ¿qué valores toma?, ¿qué
-            variables te parecen más relevantes para explicar la calidad del vino?
-          </p>
-          <div class="inline-actions">
-            <a class="button button--primary" href="#tabla-datos">Ver tabla</a>
-          </div>
-        </article>
+        <article class="page-intro-copy"><p class="eyebrow">1.1 / Datos</p><h1 class="page-title">Exploración de datos</h1><p class="page-lead">Inspecciona los registros y las variables químicas antes de entrenar el modelo.</p></article>
 
         <aside class="summary-grid">
           <article class="card metric-card">
             <span class="metric-card__label">Dataset objetivo</span>
             <strong class="metric-card__value">6.497</strong>
-            <p class="metric-card__text">registros combinando vinos blancos y tintos.</p>
+            
           </article>
           <article class="card metric-card">
             <span class="metric-card__label">Variables químicas</span>
-            <strong class="metric-card__value">11+</strong>
-            <p class="metric-card__text">atributos numéricos para construir el modelo.</p>
+            <strong class="metric-card__value">11</strong>
+            
           </article>
           <article class="card metric-card">
             <span class="metric-card__label">Variable objetivo</span>
             <strong class="metric-card__value">Calidad</strong>
-            <p class="metric-card__text">puntuación en una escala discreta del 0 al 10.</p>
+            
           </article>
         </aside>
       </section>
 
-      <section class="substeps">
-        <a class="substep-pill substep-pill--active" href="./datos.html">1.1 Datos</a>
-        <a class="substep-pill" href="./estadisticas.html">1.2 Estadísticas</a>
-      </section>
+      
 
-      <section class="data-layout" id="tabla-datos">
+      <section class="data-layout full-width" id="tabla-datos">
         <article class="card table-card">
           <div class="section-heading">
             <div>
@@ -104,11 +66,7 @@
             
           </div>
 
-          <p class="section-copy">
-            La interfaz replica la segunda pantalla de la práctica original: una tabla con filas del
-            dataset, selector de número de entradas visibles y cuadro de búsqueda para inspeccionar la
-            información de forma rápida.
-          </p>
+          
 
           <div class="dataset-banner" id="datasetBanner">
             <strong>Dataset completo:</strong> la tabla usa los 6.497 registros integrados en la propia práctica.
@@ -160,47 +118,15 @@
           </div>
         </article>
 
-        <aside class="sidebar-stack">
-          <article class="card helper-card">
-            <div class="section-heading section-heading--compact">
-              <div>
-                <span class="section-kicker">Preguntas clave</span>
-                <h3>Qué deberías observar</h3>
-              </div>
-            </div>
-            <ol class="question-list">
-              <li>
-                ¿Cómo es la variable <strong>calidad</strong>? ¿Es numérica? ¿Qué valores parece tomar?
-              </li>
-              <li>
-                ¿Qué variables, usando tu criterio, crees que podrían influir en la calidad del vino?
-              </li>
-              <li>
-                ¿Ves rangos, valores extremos o columnas que parezcan especialmente informativas?
-              </li>
-            </ol>
-          </article>
-
-          <article class="card helper-card helper-card--accent">
-            <div class="section-heading section-heading--compact">
-              <div>
-                <span class="section-kicker">Siguiente paso</span>
-                <h3>Ir a estadísticas</h3>
-              </div>
-            </div>
-            <p>
-              La siguiente pantalla profundizará en distribuciones, histogramas y promedios por grupo
-              de calidad, tal como se ve en la práctica de referencia.
-            </p>
-            <div class="button-row button-row--stretch">
-              <a class="button button--primary button--full" href="./estadisticas.html">Ir al Paso 1.2</a>
-            </div>
-          </article>
-        </aside>
+        
       </section>
+    <section class="worksheet" data-worksheet="1" aria-labelledby="worksheet-title"><div class="worksheet-head"><div><p class="section-kicker">CUADERNO DE TRABAJO</p><h2 id="worksheet-title">Respuestas del paso</h2></div><p class="worksheet-status" role="status">Guardado local en este navegador.</p></div><div class="worksheet-fields"></div><button type="button" class="button button--secondary worksheet-export">Descargar respuestas (.txt)</button><noscript>Activa JavaScript para escribir y guardar tus respuestas.</noscript></section>
+      <div class="step-bottom" aria-label="Navegación entre pasos"><a class="button button--secondary" href="./index.html">← Introducción</a><a class="button button--primary" href="./estadisticas.html">Estadísticas →</a></div>
     </main>
 
     <script src="./app.js"></script>
+    <script src="./questions.js"></script>
+    <script src="./answers.js"></script>
     <script src="./wine-data.js"></script>
     <script src="./data-insights.js"></script>
   </body>

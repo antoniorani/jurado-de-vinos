@@ -171,7 +171,7 @@ if (advancedEvaluationPage) {
     renderMetricsTable(elements.redMetrics, buildMetrics(red));
 
     elements.comparisonNote.innerHTML = 'Las dos tablas proceden del <strong>mismo modelo real</strong>, entrenado solo con el conjunto de entrenamiento. La evaluación se separa después por tipo de vino para comprobar si su comportamiento cambia entre blancos y tintos.';
-    elements.note.innerHTML = `El umbral de clasificación utilizado es <strong>${decisionThreshold.toFixed(2)}</strong> y se ha elegido usando exclusivamente los datos de entrenamiento. Compara accuracy, sensibilidad, especificidad y las casillas de error para responder las preguntas 22 y 23.`;
+    elements.note.innerHTML = `El umbral de clasificación utilizado es <strong>${decisionThreshold.toFixed(2)}</strong> y se ha elegido usando exclusivamente los datos de entrenamiento.`;
   };
 
   try {

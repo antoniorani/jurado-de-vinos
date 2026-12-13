@@ -17,44 +17,25 @@
     />
 
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./layout.css" />
   </head>
   <body>
     <main class="page-shell" data-page="evaluation">
-      <header class="topbar">
-        <div class="brand" aria-label="Identidad del proyecto">
-          <div class="brand__badge">🍷</div>
-          <div>
-            <h1 class="brand__title">Jurado de Vinos</h1>
-            <p class="brand__subtitle">Práctica interactiva de aprendizaje automático</p>
-          </div>
-        </div>
-
-        <div class="status-pill">Paso 3 · Evaluación del modelo</div>
-      </header>
+      <header class="topbar"><a class="brand" href="./index.html" aria-label="Jurado de Vinos, inicio"><span class="brand__badge" aria-hidden="true">JV</span><span class="brand__title">JURADO DE VINOS<span class="brand-dot">.</span></span></a><span class="status-pill">LABORATORIO DOCENTE · PASO 03</span></header>
 
       <nav class="steps" aria-label="Pasos de la práctica">
-        <a class="step-card" href="./index.html">
-          <span class="step-card__label">Paso 0</span>
-          <strong class="step-card__title">Introducción al caso</strong>
-        </a>
-        <a class="step-card" href="./datos.html">
-          <span class="step-card__label">Paso 1</span>
-          <strong class="step-card__title">Exploración de datos</strong>
-        </a>
-        <a class="step-card" href="./entrenamiento.html">
-          <span class="step-card__label">Paso 2</span>
-          <strong class="step-card__title">Entrenamiento del modelo</strong>
-        </a>
-        <a class="step-card step-card--active" href="./evaluacion.html">
-          <span class="step-card__label">Paso 3</span>
-          <strong class="step-card__title">Evaluación y conclusiones</strong>
-        </a>
+        <a class="step-card" href="./index.html"><span class="step-card__label">00</span><strong class="step-card__title">Introducción</strong></a>
+        <a class="step-card" href="./datos.html"><span class="step-card__label">1.1</span><strong class="step-card__title">Datos</strong></a>
+        <a class="step-card" href="./estadisticas.html"><span class="step-card__label">1.2</span><strong class="step-card__title">Estadísticas</strong></a>
+        <a class="step-card" href="./entrenamiento.html"><span class="step-card__label">02</span><strong class="step-card__title">Entrenamiento</strong></a>
+        <a class="step-card step-card--active" aria-current="page" href="./evaluacion.html"><span class="step-card__label">03</span><strong class="step-card__title">Evaluación</strong></a>
+        <a class="step-card" href="./evaluacion-avanzada.html"><span class="step-card__label">Extra</span><strong class="step-card__title">Análisis extra</strong></a>
       </nav>
 
       <section class="empty-state-section" id="evaluationEmptyState" hidden>
         <article class="card helper-card helper-card--accent empty-state-card">
           <span class="eyebrow">Paso 3 · Evaluación del modelo</span>
-          <h2 class="page-title">Antes de evaluar, primero hay que entrenar el modelo.</h2>
+          <h2 class="page-title">Entrena un modelo para ver los resultados.</h2>
           <p class="page-lead">Para ver resultados, métricas y la matriz de confusión, accede al Paso 2 y pulsa <strong>Entrenar modelo</strong>.</p>
           <div class="button-row">
             <a class="button button--primary" href="./entrenamiento.html">Ir al Paso 2</a>
@@ -64,39 +45,28 @@
 
       <div id="evaluationContent">
       <section class="page-intro-grid">
-        <article class="card page-intro-copy">
-          <span class="eyebrow">Paso 3 · Validación del modelo</span>
-          <h2 class="page-title">Ahora toca comprobar si el jurado automático acierta.</h2>
-          <p class="page-lead">
-            Esta pantalla resume el rendimiento del modelo sobre el conjunto de prueba, con una matriz de confusión,
-            métricas de clasificación y una estimación de qué variables han sido más influyentes en la decisión final.
-          </p>
-          <p>
-            La idea sigue la misma lógica de la práctica original: entrenar un modelo con una configuración determinada
-            y observar después si distingue bien entre vinos que deberíamos comprar y vinos que convendría rechazar.
-          </p>
-        </article>
+        <article class="page-intro-copy"><p class="eyebrow">03 / Evaluación</p><h1 class="page-title">Evaluación del modelo</h1><p class="page-lead">Analiza la matriz de confusión, las métricas de clasificación y la importancia de las variables sobre el modelo entrenado.</p></article>
 
         <aside class="dashboard-grid">
           <article class="card dashboard-card">
             <span class="dashboard-card__label">Algoritmo</span>
             <strong class="dashboard-card__value dashboard-card__value--small" data-eval-stat="algorithm">-</strong>
-            <p class="dashboard-card__text">método usado en la configuración actual.</p>
+            
           </article>
           <article class="card dashboard-card">
             <span class="dashboard-card__label">Corte de compra</span>
             <strong class="dashboard-card__value" data-eval-stat="threshold">-</strong>
-            <p class="dashboard-card__text">criterio que separa vinos comprables y rechazables.</p>
+            
           </article>
           <article class="card dashboard-card">
             <span class="dashboard-card__label">Partición</span>
             <strong class="dashboard-card__value dashboard-card__value--small" data-eval-stat="split">-</strong>
-            <p class="dashboard-card__text">reparto entre entrenamiento y prueba.</p>
+            
           </article>
           <article class="card dashboard-card dashboard-card--accent">
             <span class="dashboard-card__label">Variables activas</span>
             <strong class="dashboard-card__value" data-eval-stat="features">-</strong>
-            <p class="dashboard-card__text">atributos empleados para generar esta evaluación.</p>
+            
           </article>
         </aside>
       </section>
@@ -190,7 +160,7 @@
           <div class="section-heading section-heading--compact">
             <div>
               <span class="section-kicker">Conclusión</span>
-              <h3>Qué te dice esta evaluación</h3>
+              <h3>Resumen de resultados</h3>
             </div>
           </div>
           <p id="evaluationNote">
@@ -202,9 +172,13 @@
         </article>
       </section>
       </div>
+    <section class="worksheet" data-worksheet="4" aria-labelledby="worksheet-title"><div class="worksheet-head"><div><p class="section-kicker">CUADERNO DE TRABAJO</p><h2 id="worksheet-title">Respuestas del paso</h2></div><p class="worksheet-status" role="status">Guardado local en este navegador.</p></div><div class="worksheet-fields"></div><button type="button" class="button button--secondary worksheet-export">Descargar respuestas (.txt)</button><noscript>Activa JavaScript para escribir y guardar tus respuestas.</noscript></section>
+      
     </main>
 
     <script src="./app.js"></script>
+    <script src="./questions.js"></script>
+    <script src="./answers.js"></script>
     <script src="./wine-data.js"></script>
     <script src="./ml-models.js"></script>
     <script src="./evaluation.js"></script>
